@@ -6,7 +6,7 @@ export default function Counter() {
   // TODO 2: реализуйте уменьшение не ниже 0
   const decrease = () => setCount(previous => Math.max(0, previous - 1));
   // TODO 3: реализуйте сброс
-  const reset = () => {};
+  const reset = () => setCount(0);
   return (
     <section className="panel" style={{ maxWidth: 600 }}>
       <h2>Счётчик</h2>
