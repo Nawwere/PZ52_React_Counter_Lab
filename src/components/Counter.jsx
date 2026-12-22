@@ -15,8 +15,8 @@ export default function Counter() {
       </div>
       <div className="toolbar">
         {/* TODO 4: добавьте disabled при границах */}
-        <button onClick={decrease}>−1</button>
-        <button onClick={increase}>+1</button>
+        <button onClick={decrease} disabled={count === 0}>-1</button>
+        <button onClick={increase} disabled={count === 10}>+1</button>
         <button className="secondary" onClick={reset}>
           Сброс
         </button>
