@@ -2,7 +2,7 @@ import { useState } from "react";
 export default function Counter() {
   const [count, setCount] = useState(0);
   // TODO 1: реализуйте увеличение до 10
-  const increase = () => {};
+  const increase = () => setCount(previous => Math.min(10, previous + 1));
   // TODO 2: реализуйте уменьшение не ниже 0
   const decrease = () => {};
   // TODO 3: реализуйте сброс
