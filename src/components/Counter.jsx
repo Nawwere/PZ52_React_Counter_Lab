@@ -17,6 +17,7 @@ export default function Counter() {
         {/* TODO 4: добавьте disabled при границах */}
         <button onClick={decrease} disabled={count === 0}>-1</button>
         <button onClick={increase} disabled={count === 10}>+1</button>
+        <button onClick={() => setCount(previous => Math.min(10, previous + 2))} disabled={count === 10}>+2</button>
         <button className="secondary" onClick={reset}>
           Сброс
         </button>
