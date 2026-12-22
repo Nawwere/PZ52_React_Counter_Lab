@@ -23,6 +23,7 @@ export default function Counter() {
       </div>
       {/* TODO 5: покажите сообщение при достижении 10 */}
       <p className="status">Допустимый диапазон: 0–10</p>
+      {count === 10 && <p className="status">Достигнут максимум</p>}
     </section>
   );
 }
