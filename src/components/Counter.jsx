@@ -4,7 +4,7 @@ export default function Counter() {
   // TODO 1: реализуйте увеличение до 10
   const increase = () => setCount(previous => Math.min(10, previous + 1));
   // TODO 2: реализуйте уменьшение не ниже 0
-  const decrease = () => {};
+  const decrease = () => setCount(previous => Math.max(0, previous - 1));
   // TODO 3: реализуйте сброс
   const reset = () => {};
   return (
